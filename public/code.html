@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Douglas Mateus | Front-End Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#004a75",
+                        "secondary-container": "#0072b0",
+                        "on-background": "#e5e2e1",
+                        "secondary-fixed-dim": "#95ccff",
+                        "outline": "#859583",
+                        "secondary-fixed": "#cde5ff",
+                        "on-secondary-fixed": "#001d32",
+                        "on-surface": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "inverse-primary": "#006e2c",
+                        "background": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1c1b1b",
+                        "primary-container": "#1ed760",
+                        "surface-bright": "#393939",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#3c4a3c",
+                        "surface-container": "#201f1f",
+                        "primary": "#4cf479",
+                        "on-tertiary-fixed-variant": "#004d61",
+                        "primary-fixed-dim": "#34e36a",
+                        "on-primary-fixed-variant": "#00531f",
+                        "error-container": "#93000a",
+                        "secondary": "#95ccff",
+                        "error": "#ffb4ab",
+                        "on-primary": "#003913",
+                        "on-secondary": "#003352",
+                        "surface-container-highest": "#353534",
+                        "on-secondary-container": "#e7f1ff",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-dim": "#131313",
+                        "tertiary-fixed": "#b8eaff",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-fixed-dim": "#87d1ed",
+                        "on-tertiary-fixed": "#001f28",
+                        "surface-tint": "#34e36a",
+                        "on-tertiary": "#003544",
+                        "on-primary-container": "#005721",
+                        "on-surface-variant": "#bbcbb8",
+                        "tertiary-container": "#7bc5e1",
+                        "surface": "#131313",
+                        "on-primary-fixed": "#002108",
+                        "on-error": "#690005",
+                        "primary-fixed": "#69ff89",
+                        "on-tertiary-container": "#005266",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary": "#97e1fe"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-lg": "48px",
+                        "margin-edge": "32px",
+                        "stack-sm": "8px",
+                        "container-max": "1200px",
+                        "stack-md": "16px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Space Grotesk"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Be Vietnam Pro"],
+                        "display": ["Be Vietnam Pro"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(24, 24, 24, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .spotify-gradient {
+            background: linear-gradient(135deg, #1ed760 0%, #4cf479 100%);
+        }
+        .bento-card-overlay {
+            background: linear-gradient(to top, rgba(19, 19, 19, 0.95) 0%, rgba(19, 19, 19, 0.4) 50%, rgba(19, 19, 19, 0) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-neutral-800/50 shadow-2xl shadow-green-500/5">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-16">
+<div class="text-lg font-black tracking-tighter text-white">
+                Douglas Mateus
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-be-vietnam-pro text-sm tracking-tight font-medium text-neutral-400 hover:text-white transition-colors" href="#projects">Projects</a>
+<a class="font-be-vietnam-pro text-sm tracking-tight font-medium text-neutral-400 hover:text-white transition-colors" href="#skills">Skills</a>
+<a class="font-be-vietnam-pro text-sm tracking-tight font-medium text-neutral-400 hover:text-white transition-colors" href="#about">About</a>
+<a class="font-be-vietnam-pro text-sm tracking-tight font-medium text-neutral-400 hover:text-white transition-colors" href="#contact">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-bold text-sm hover:scale-105 transition-transform duration-200 active:scale-95">
+                Hire Me
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center pt-24 px-6 md:px-margin-edge max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="order-2 lg:order-1">
+<span class="font-label-caps text-primary mb-stack-md block">SENIOR FRONT-END ENGINEER</span>
+<h1 class="font-display text-display text-white mb-stack-md">
+                        Engineering <span class="text-primary">Rhythmic</span> User Experiences.
+                    </h1>
+<p class="text-body-lg text-on-surface-variant max-w-lg mb-stack-lg">
+                        I build high-performance, accessible, and visually immersive web interfaces that feel as fluid as your favorite playlist.
+                    </p>
+<div class="flex flex-wrap gap-stack-md">
+<a class="px-8 py-4 bg-primary-container text-on-primary-container rounded-full font-bold text-body-md hover:scale-105 transition-transform" href="#contact">
+                            Let's Work Together
+                        </a>
+<a class="px-8 py-4 border border-outline-variant text-white rounded-full font-bold text-body-md hover:bg-white/5 transition-colors" href="#projects">
+                            View Projects
+                        </a>
+</div>
+</div>
+<div class="order-1 lg:order-2 relative">
+<div class="aspect-square rounded-2xl overflow-hidden glass-card relative z-10 p-2">
+<img alt="Professional portrait of Douglas Mateus" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCir5L_0XS1TT9Qfm-ev0mcIUdYExrIfqrOtUGEzxnPVV5LzvIS0EGtj1Uicb5K85bmAxMKmKi-e0UpnXrWy26pQa4NxLf1Eikl6bO4v-bxrvhg567oHMP3_qw45CV0DLFvB4WsrhDpSkRxj1FRxgerp0mb0ZK7mxzyVecpdcN9KEnd6P3SeYW4_32mOc6xIT0PqZ5fp7Hso8VIQss384pBJB7ruew3oTit0Gah1acKUg_8Eghd5XBUEYk54ssBMBCXmeZPwqcouq46"/>
+</div>
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-primary/20 blur-[100px] rounded-full -z-0"></div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap px-6 md:px-margin-edge bg-surface-container-lowest" id="about">
+<div class="max-center max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-headline-lg text-white sticky top-24">The Architect Behind the Code</h2>
+</div>
+<div class="md:col-span-8 space-y-stack-lg">
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                            With over 8 years of experience in the digital front-line, I specialize in bridging the gap between complex engineering and intuitive design. My philosophy is simple: code should be as clean as the UI it powers. 
+                        </p>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                            I don't just build websites; I engineer digital ecosystems. From architecting scalable design systems in Tailwind to optimizing React render cycles for ultra-low latency, my work is centered around the human on the other side of the screen.
+                        </p>
+<div class="grid grid-cols-2 gap-gutter pt-stack-lg">
+<div>
+<div class="text-primary font-display text-headline-lg">50+</div>
+<div class="text-on-surface-variant font-label-caps">Projects Delivered</div>
+</div>
+<div>
+<div class="text-primary font-display text-headline-lg">12K+</div>
+<div class="text-on-surface-variant font-label-caps">Coffee Cups</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap px-6 md:px-margin-edge max-w-7xl mx-auto" id="skills">
+<div class="text-center mb-section-gap">
+<span class="font-label-caps text-primary">TECH STACK</span>
+<h2 class="font-headline-lg text-headline-lg text-white mt-stack-sm">Precision Instruments</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-stack-md">
+<div class="glass-card p-6 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">developer_board</span>
+<h3 class="text-white font-headline-md text-body-md mb-2">React</h3>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[95%]"></div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h3 class="text-white font-headline-md text-body-md mb-2">TypeScript</h3>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[90%]"></div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">palette</span>
+<h3 class="text-white font-headline-md text-body-md mb-2">Tailwind</h3>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[100%]"></div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<h3 class="text-white font-headline-md text-body-md mb-2">Next.js</h3>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%]"></div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">database</span>
+<h3 class="text-white font-headline-md text-body-md mb-2">Node.js</h3>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[80%]"></div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h3 class="text-white font-headline-md text-body-md mb-2">Figma</h3>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section (Bento Grid) -->
+<section class="py-section-gap px-6 md:px-margin-edge bg-surface-container-low" id="projects">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-section-gap gap-stack-md">
+<div>
+<span class="font-label-caps text-primary">FEATURED WORK</span>
+<h2 class="font-headline-lg text-headline-lg text-white mt-stack-sm">Digital Playlists</h2>
+</div>
+<div class="text-on-surface-variant font-body-md max-w-xs">
+                        A collection of hand-crafted interfaces, focused on speed and aesthetic precision.
+                    </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-gutter h-auto md:h-[800px]">
+<!-- Bento Project 1: Wide Top (2 cols, 1 row) -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 cursor-pointer">
+<img alt="SonicStream Analytics Interface" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6qefwt2hoCJN48NfNkaPed9cTLuL2YFfM5a3WK2C2fkOOcqw6qEyWldQpXQazZF-nr39KMEk-KlnujiWHPgAHG8VKfUtHNRDVulw1HJKCJNChuvFQMpGhTekreeZ_lUsSLRB7JVpXAGm2mC5y9olAS7tM6Lou83B7wpwG6xdrw-jFIYkKLpz_V-tooPwW5-I5D8WNiMkO1-zJQdseIe2vccxzaYTSb9OtKR6Rysoj4rKSusMIqW5z8I0axJo6NieOCN07WkTmQS0U"/>
+<div class="absolute inset-0 bento-card-overlay flex flex-col justify-end p-8">
+<div class="flex gap-2 mb-4">
+<span class="font-label-caps px-3 py-1 bg-primary-container/20 backdrop-blur-md rounded-full text-[10px] text-primary">REACT</span>
+<span class="font-label-caps px-3 py-1 bg-primary-container/20 backdrop-blur-md rounded-full text-[10px] text-primary">D3.JS</span>
+<span class="font-label-caps px-3 py-1 bg-primary-container/20 backdrop-blur-md rounded-full text-[10px] text-primary">WEB AUDIO</span>
+</div>
+<h3 class="text-white font-headline-lg mb-2">SonicStream Analytics</h3>
+<p class="text-on-surface-variant text-body-md max-w-md group-hover:text-white transition-colors">Real-time engagement tracking for global music labels with custom audio visualization engines.</p>
+<div class="mt-6 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+<span class="inline-flex items-center gap-2 text-primary font-bold text-sm">
+                                    Explore Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Bento Project 2: Tall Right (1 col, 2 rows) -->
+<div class="md:row-span-2 group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 cursor-pointer">
+<img alt="Lumina Workspace Mobile App" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCizfjhdpDa0dd_g2b208BiBrPxlA0fFzXkq4oYRJTZlpmIUPSsakYFNeKiPn0CvJndfkElOLFvevyaIlaPvMTMIxXQLtO-eUPN5zIIOSpsCB4JY86WAFKjeinKUgXod84wVYz-wFRyA4307D7P63jYU3V9Dp5qlgWDgBk0iYzL6kPQtX-BH5FxJYs4IJRoD36GG6MJxw3onMj0WfdGrM7goqlAdPV_EJfCLrR-0FaA7W90a8013CSxUNOJxjK1yeh11t0lbus7EtJm"/>
+<div class="absolute inset-0 bento-card-overlay flex flex-col justify-end p-8">
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-caps px-3 py-1 bg-primary-container/20 backdrop-blur-md rounded-full text-[10px] text-primary">NEXT.JS</span>
+<span class="font-label-caps px-3 py-1 bg-primary-container/20 backdrop-blur-md rounded-full text-[10px] text-primary">TAILWIND</span>
+</div>
+<h3 class="text-white font-headline-md mb-2">Lumina Workspace</h3>
+<p class="text-on-surface-variant text-body-md group-hover:text-white transition-colors">Hyper-local workspace booking with atomic design system and geo-fenced interactions.</p>
+<div class="mt-6 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+<span class="inline-flex items-center gap-2 text-primary font-bold text-sm">
+                                    Launch App <span class="material-symbols-outlined text-sm">open_in_new</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Bento Project 3: Bottom Left (1 col, 1 row) -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 cursor-pointer aspect-square md:aspect-auto">
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-primary/10 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col justify-between p-8 border-l-4 border-primary/20 group-hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-4xl group-hover:scale-110 transition-transform">architecture</span>
+<div>
+<h3 class="text-white font-headline-md mb-1">UI Core v2.0</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">Enterprise-grade component library for Fintech startups.</p>
+<div class="mt-4 flex gap-2">
+<span class="text-[10px] font-label-caps text-primary bg-primary/10 px-2 py-0.5 rounded">STORYBOOK</span>
+<span class="text-[10px] font-label-caps text-primary bg-primary/10 px-2 py-0.5 rounded">FIGMA</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Project 4: Bottom Middle (1 col, 1 row) -->
+<div class="group relative overflow-hidden rounded-2xl bg-neutral-900 border border-white/5 transition-all duration-500 cursor-pointer aspect-square md:aspect-auto">
+<div class="absolute inset-0 flex items-center justify-center opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-white">code_off</span>
+</div>
+<div class="relative h-full flex flex-col justify-end p-8 bg-gradient-to-t from-black/80 to-transparent">
+<div class="flex gap-2 mb-2">
+<span class="font-label-caps text-primary-container text-[10px]">TYPESCRIPT</span>
+</div>
+<h3 class="text-white font-headline-md mb-1">Rhythm API</h3>
+<p class="text-on-surface-variant text-body-sm">Middleware for low-latency streaming metadata extraction.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-6 md:px-margin-edge max-w-4xl mx-auto" id="contact">
+<div class="text-center mb-stack-lg">
+<h2 class="font-display text-headline-lg text-white mb-stack-sm">Let’s Start a Project</h2>
+<p class="text-on-surface-variant text-body-lg">Available for freelance opportunities and full-time senior roles.</p>
+</div>
+<form class="glass-card p-8 md:p-12 rounded-2xl space-y-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">FULL NAME</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">EMAIL ADDRESS</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">PROJECT BRIEF</label>
+<textarea class="w-full bg-surface-container-lowest border-outline-variant rounded-lg px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" rows="4"></textarea>
+</div>
+<button class="w-full spotify-gradient text-on-primary font-bold py-4 rounded-full text-body-md hover:scale-[1.02] transition-transform" type="submit">
+                    Send Message
+                </button>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-950 border-t border-neutral-900 w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+<div class="text-sm font-bold text-neutral-200">
+                Douglas Mateus
+            </div>
+<div class="flex gap-8">
+<a class="font-be-vietnam-pro text-xs text-neutral-600 hover:text-green-400 transition-colors" href="#">GitHub</a>
+<a class="font-be-vietnam-pro text-xs text-neutral-600 hover:text-green-400 transition-colors" href="#">LinkedIn</a>
+<a class="font-be-vietnam-pro text-xs text-neutral-600 hover:text-green-400 transition-colors" href="#">Twitter</a>
+<a class="font-be-vietnam-pro text-xs text-neutral-600 hover:text-green-400 transition-colors" href="#">Resume</a>
+</div>
+<p class="font-be-vietnam-pro text-xs text-neutral-500">
+                © 2024 Douglas Mateus. Engineered for Performance.
+            </p>
+</div>
+</footer>
+</body></html>

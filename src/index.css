@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Inter:wght@400;500&family=Space+Grotesk:wght@700&display=swap');
+@import "tailwindcss";
+
+/* ─── Design Tokens para Tailwind v4 ─────────────────────────────── */
+@theme {
+  /* Fontes */
+  --font-heading: 'Be Vietnam Pro', sans-serif;
+  --font-body:    'Inter', sans-serif;
+  --font-label:   'Space Grotesk', sans-serif;
+
+  /* Cores do design system */
+  --color-primary:             #4cf479;
+  --color-primary-foreground:  #003913;
+  --color-primary-container:   #1ed760;
+  --color-on-primary:          #003913;
+  --color-on-primary-container: #005721;
+  --color-secondary:           #95ccff;
+  --color-on-secondary:        #003352;
+  --color-surface:             #131313;
+  --color-surface-low:         #0e0e0e;
+  --color-surface-container:   #201f1f;
+  --color-on-surface:          #e5e2e1;
+  --color-on-surface-variant:  #bbcbb8;
+  --color-outline:             #859583;
+  --color-outline-variant:     #3c4a3c;
+  --color-error:               #ffb4ab;
+
+  /* Glows (com opacidade) */
+  --color-primary-glow-sm:     rgba(76,244,121,0.12);
+  --color-primary-glow:        rgba(76,244,121,0.15);
+  --color-primary-glow-md:     rgba(76,244,121,0.30);
+}
+
+@layer base {
+  :root {
+    --background: #131313;
+    --surface: #131313;
+    --surface-dim: #131313;
+    --surface-bright: #393939;
+    --surface-container-lowest: #0e0e0e;
+    --surface-container-low: #1c1b1b;
+    --surface-container: #201f1f;
+    --surface-container-high: #2a2a2a;
+    --surface-container-highest: #353534;
+    --on-surface: #e5e2e1;
+    --on-surface-variant: #bbcbb8;
+    --outline: #859583;
+    --outline-variant: #3c4a3c;
+    --primary: #4cf479;
+    --on-primary: #003913;
+    --primary-container: #1ed760;
+    --on-primary-container: #005721;
+    --secondary: #95ccff;
+    --on-secondary: #003352;
+    --error: #ffb4ab;
+    --on-error: #690005;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #131313;
+    color: #e5e2e1;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(76, 244, 121, 0.3);
+  }
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: rgba(24, 24, 24, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Spotify gradient button */
+.spotify-gradient {
+  background: linear-gradient(135deg, #1ed760 0%, #4cf479 100%);
+}
+
+/* Bento card overlay */
+.bento-card-overlay {
+  background: linear-gradient(to top, rgba(19, 19, 19, 0.95) 0%, rgba(19, 19, 19, 0.4) 50%, rgba(19, 19, 19, 0) 100%);
+}
+
+/* Logo loop animation */
+@keyframes logo-loop-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes logo-loop-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
